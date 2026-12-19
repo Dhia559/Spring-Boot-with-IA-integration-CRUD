@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>PromptPulse - Usage History</title></head>
+<body>
+<h1>PromptPulse</h1>
+<p><a href="index.html">Dashboard</a> | <a href="engineers.html">Engineers</a> | <a href="models.html">AI Models</a> | <a href="usage.html">Usage History</a> | <a href="assistant.html">AI Assistant</a></p><hr>
+<h2>Record a usage event</h2>
+<form id="usage-form">
+  <p>Engineer ID: <input name="engineerId" type="number" required></p>
+  <p>Model ID: <input name="modelId" type="number" required></p>
+  <p>Input tokens: <input name="inputTokens" type="number" min="0" required></p>
+  <p>Output tokens: <input name="outputTokens" type="number" min="0" required></p>
+  <p>Purpose: <input name="purpose" required placeholder="e.g. Code review"></p>
+  <p><button type="submit">Record usage</button></p>
+  <p id="usage-form-message"></p>
+</form>
+<h2>Usage history</h2>
+<table border="1" cellpadding="5">
+<thead><tr><th>Engineer</th><th>Model</th><th>Input</th><th>Output</th><th>Purpose</th><th>Date</th></tr></thead>
+<tbody id="usage-body"></tbody>
+</table>
+<p id="message"></p>
+<script src="script.js"></script>
+</body>
+</html>

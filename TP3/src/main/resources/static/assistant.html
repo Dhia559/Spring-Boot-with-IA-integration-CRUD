@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>PromptPulse - AI Assistant</title></head>
+<body>
+<h1>PromptPulse</h1>
+<p><a href="index.html">Dashboard</a> | <a href="engineers.html">Engineers</a> | <a href="models.html">AI Models</a> | <a href="usage.html">Usage History</a> | <a href="assistant.html">AI Assistant</a></p><hr>
+<h2>AI Assistant</h2>
+<p>Conversation ID: <input id="conversation-id" value="1">
+<button type="button" id="new-conversation">New conversation ID</button></p>
+<p><label><input type="checkbox" id="stream-toggle"> Use streaming endpoint</label></p>
+<pre id="chat-messages" style="border:1px solid black; height:300px; overflow:auto; white-space:pre-wrap;">Assistant: Hello! Ask me about PromptPulse usage or quotas.
+</pre>
+<form id="chat-form">
+  <textarea id="chat-input" rows="3" cols="60" required></textarea><br>
+  <button type="submit" id="send-btn">Send</button>
+</form>
+<p id="message"></p>
+<script src="script.js"></script>
+</body>
+</html>

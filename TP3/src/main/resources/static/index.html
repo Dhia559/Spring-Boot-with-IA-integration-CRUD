@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>PromptPulse - Dashboard</title></head>
+<body>
+<h1>PromptPulse</h1>
+<p><a href="index.html">Dashboard</a> | <a href="engineers.html">Engineers</a> | <a href="models.html">AI Models</a> | <a href="usage.html">Usage History</a> | <a href="assistant.html">AI Assistant</a></p><hr>
+<h2>Dashboard</h2>
+<table border="1" cellpadding="5">
+<tr><th>Engineers</th><th>AI Models</th><th>Usage Records</th><th>Tokens Recorded</th></tr>
+<tr><td id="stat-engineers">-</td><td id="stat-models">-</td><td id="stat-usages">-</td><td id="stat-tokens">-</td></tr>
+</table>
+<h3>Recent usage</h3>
+<table border="1" cellpadding="5">
+<thead><tr><th>Engineer</th><th>Model</th><th>Input</th><th>Output</th><th>Purpose</th><th>Date</th></tr></thead>
+<tbody id="recent-usage-body"></tbody>
+</table>
+<p id="message"></p>
+<script src="script.js"></script>
+</body>
+</html>
