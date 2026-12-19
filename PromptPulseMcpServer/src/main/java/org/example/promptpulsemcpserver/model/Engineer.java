@@ -1,0 +1,75 @@
+package org.example.promptpulsemcpserver.model;
+
+
+import jakarta.persistence.*;
+import org.springframework.web.bind.annotation.Mapping;
+
+import java.util.List;
+
+@Entity
+@Table(name = "engineers")
+public class Engineer {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id ;
+
+    @Column(name = "full_name")
+    private String fullName ;
+
+    @Column(name = "team")
+    private String team ;
+
+    @Column(name = "monthly_token_limit")
+    private Long monthlyTtokenLimit ;
+
+    @Column(name = "active")
+    private Boolean active ;
+
+
+
+    public boolean isActive() {
+        return active ;
+    }
+
+    public long getId() {
+        return id;
+    }
+
+    public void setId(long id) {
+        this.id = id;
+    }
+
+    public String getFullName() {
+        return fullName;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+
+    public String getTeam() {
+        return team;
+    }
+
+    public void setTeam(String team) {
+        this.team = team;
+    }
+
+    public Boolean getActive() {
+        return active;
+    }
+
+    public void setActive(Boolean active) {
+        this.active = active;
+    }
+
+
+
+    public Long getMonthlyTtokenLimit() {
+        return monthlyTtokenLimit;
+    }
+
+    public void setMonthlyTtokenLimit(long monthlyTtokenLimit) {
+        this.monthlyTtokenLimit = monthlyTtokenLimit;
+    }
+}
